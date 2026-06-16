@@ -4,7 +4,7 @@ import 'core/locator/injectable.dart';
 import 'core/navigation/routes.dart';
 import 'core/theme/theme.dart';
 
-void main() {
+void main() async {
   configureDependencies();
   runApp(const MyApp());
 }
@@ -24,7 +24,11 @@ class MyApp extends StatelessWidget {
           title: 'Fwayé',
           theme: AppTheme.lightTheme,
           darkTheme: AppTheme.darkTheme,
+          themeAnimationDuration: const Duration(milliseconds: 600),
+          themeAnimationCurve: Curves.easeInOutCubic,
           routerDelegate: getIt<AppRouter>().delegate(),
+          routeInformationParser: getIt<AppRouter>().defaultRouteParser(),
+          routeInformationProvider: getIt<AppRouter>().routeInfoProvider(),
         );
       },
     );
