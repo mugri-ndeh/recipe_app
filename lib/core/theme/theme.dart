@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:recipe_app/core/constants/colors.dart';
-import 'package:recipe_app/gen/fonts.gen.dart';
+import '../constants/colors.dart';
+import 'typography.dart';
+import '../../gen/fonts.gen.dart';
 
 class AppTheme {
   AppTheme._(); // Prevents instantiation
@@ -10,6 +11,7 @@ class AppTheme {
     primaryColor: AppColors.primary,
     brightness: Brightness.light,
     fontFamily: FontFamily.inter,
+    textTheme: AppTypography.textTheme,
   );
 
   static ThemeData get darkTheme => ThemeData(
@@ -17,5 +19,6 @@ class AppTheme {
     primaryColor: AppColors.primary,
     brightness: Brightness.dark,
     fontFamily: FontFamily.inter,
+    textTheme: AppTypography.textTheme.apply(bodyColor: AppColors.secondary),
   );
 }

@@ -1,6 +1,6 @@
 import 'package:auto_route/auto_route.dart';
 import 'package:injectable/injectable.dart';
-import 'package:recipe_app/core/navigation/routes.gr.dart';
+import 'routes.gr.dart';
 
 @Singleton()
 @AutoRouterConfig()

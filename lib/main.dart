@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
-import 'package:recipe_app/core/locator/injectable.dart';
-import 'package:recipe_app/core/navigation/routes.dart';
-import 'package:recipe_app/core/theme/theme.dart';
+import 'core/locator/injectable.dart';
+import 'core/navigation/routes.dart';
+import 'core/theme/theme.dart';
 
 void main() {
   configureDependencies();
